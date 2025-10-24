@@ -1,0 +1,74 @@
+
+/* style.css - visual inspired by your designs */
+
+:root{
+  --bg:#16021b;
+  --panel:#3b0f53;
+  --accent:#00f0ff;
+  --purple:#8a2be2;
+  --muted:#5a2b6a;
+  --text:#ffffff;
+  --card-radius:18px;
+  --pixel: 'Courier New', monospace;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family: 'Segoe UI', Roboto, Arial, Helvetica, var(--pixel);background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;}
+
+.container{max-width:420px;margin:0 auto;padding:28px;}
+
+/* common card style */
+.card{background:rgba(59,15,83,0.95);padding:18px;border-radius:var(--card-radius);box-shadow:0 6px 30px rgba(0,0,0,0.6);}
+
+/* big titles with pixel look */
+.title{font-size:28px;letter-spacing:2px;margin:18px 0 12px;display:flex;align-items:center;gap:14px;}
+.title .back{width:48px;height:48px;border-radius:12px;background:transparent;border:4px solid var(--accent);display:flex;align-items:center;justify-content:center;color:var(--bg);font-weight:bold;}
+
+/* forms */
+.input, textarea, select{
+  width:100%;padding:14px;border-radius:14px;border:none;margin:8px 0;background:linear-gradient(180deg, rgba(138,43,226,0.15), rgba(138,43,226,0.08));
+  color:var(--text);font-size:15px;
+}
+textarea{min-height:120px;resize:vertical;padding-top:18px;}
+
+/* small grid for date/time */
+.row{display:flex;gap:12px;}
+.row .half{flex:1;}
+
+/* priority buttons */
+.priority{display:flex;gap:12px;margin:10px 0 20px;}
+.prio-btn{flex:0 0 auto;padding:12px 18px;border-radius:14px;background:#2b5560;color:var(--accent);font-weight:700;cursor:pointer;border:3px solid rgba(0,0,0,0.15);}
+
+/* action buttons */
+.btn{display:inline-block;padding:14px 18px;border-radius:14px;border:none;background:var(--purple);color:white;font-weight:700;cursor:pointer;margin:8px 6px;}
+.btn.ghost{background:transparent;border:3px solid rgba(255,255,255,0.06);}
+.btn.save{background:#0f6371;color:var(--accent);}
+
+/* home checklist style */
+.checklist{margin-top:12px;border-radius:18px;padding:18px;border:4px solid rgba(0,240,255,0.7);}
+.checklist li{display:flex;align-items:center;padding:12px 6px;font-size:20px;gap:12px}
+
+/* floating add */
+.fab{position:fixed;right:36px;bottom:36px;width:72px;height:72px;border-radius:50%;background:var(--bg);border:6px solid var(--accent);font-size:34px;color:var(--accent);display:flex;align-items:center;justify-content:center;cursor:pointer;}
+
+/* stats circle simple */
+.progress-wrap{display:flex;justify-content:center;align-items:center;padding:28px;background:rgba(138,43,226,0.06);border-radius:14px;}
+.progress{width:160px;height:160px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:conic-gradient(#5dd1ff var(--pct,0%), rgba(255,255,255,0.06) 0);border:14px solid rgba(0,0,0,0.12)}
+
+/* small cards */
+.stats-grid{display:flex;gap:12px;justify-content:space-between;margin-top:18px;}
+.stats-item{flex:1;background:rgba(0,0,0,0.15);padding:16px;border-radius:12px;text-align:center;}
+
+/* weekly bars */
+.weekly .bar{background:rgba(255,255,255,0.06);border-radius:8px;height:18px;margin:12px 0;overflow:hidden}
+.weekly .bar > span{display:block;height:100%;background:var(--accent);width:0;text-align:right;padding-right:8px;color:#001;}
+
+/* background images: use assets if available */
+.bg-hero{background-image:url('assets/Welcome to ToDo List! (1).png');background-size:cover;background-position:center;}
+
+/* responsive */
+@media(min-width:700px){.container{padding:40px} .title{font-size:36px}}
+
+/* utility */
+.hidden{display:none;}
+small.note{display:block;color:rgba(255,255,255,0.6);margin-top:8px;text-align:center;}

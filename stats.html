@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estatísticas</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <div class="container">
+    <div class="title"><span class="back" onclick="location.href='home.html'">◀</span> Estatísticas</div>
+    <div class="card">
+      <div class="progress-wrap">
+        <div class="progress" style="--pct:33%"></div>
+      </div>
+      <div style="text-align:center;margin-top:8px;font-size:22px" id="pctTxt">33%</div>
+      <div class="stats-grid">
+        <div class="stats-item"><div id="totalVal">0</div><small>Total</small></div>
+        <div class="stats-item"><div id="pendVal">0</div><small>Pendentes</small></div>
+        <div class="stats-item"><div id="doneVal">0</div><small>Concluídos</small></div>
+      </div>
+      <div style="margin-top:18px;text-align:center">
+        <button class="btn" onclick="location.href='weekly.html'">Ver Produtividade semanal</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
